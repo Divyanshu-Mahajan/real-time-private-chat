@@ -6,6 +6,8 @@ const http = require("http");
 const app = require("./app");
 const { Server } = require("socket.io");
 const server = http.createServer(app);
+const initSocket = require("./socket");
+
 const io = new Server(server, {
     cors: {
         origin: "*",
@@ -13,6 +15,8 @@ const io = new Server(server, {
         credentials: true
     }
 });
+
+initSocket(io);
 
 const PORT = process.env.PORT || 3000;
 
