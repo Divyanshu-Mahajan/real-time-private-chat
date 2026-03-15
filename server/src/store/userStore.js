@@ -6,7 +6,7 @@ const addUser = (socketId, name) => {
         name
     };
 
-    userMap.set(id, user);
+    userMap.set(socketId, user);
 };
 
 const removeUser = (socketId) => {
@@ -14,7 +14,7 @@ const removeUser = (socketId) => {
 };
 
 const getAllUsers = () => {
-    return Array.from(userMap);
+    return Array.from(userMap.values());
 };
 
 const getUser = (socketId) => {
