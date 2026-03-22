@@ -1,5 +1,5 @@
 const joinHandler = require("./handler/joinHandler");
-const privateChatHandler = require("./handler/privateChatHanlder");
+const privateChatHandler = require("./handler/privateChatHandler");
 
 module.exports = (io) => {
     io.on("connection", (socket) => {
