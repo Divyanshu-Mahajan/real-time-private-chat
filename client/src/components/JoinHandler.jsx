@@ -18,14 +18,24 @@ const JoinHandler = () => {
     };
 
     return (
-        <form onSubmit={joinSubmitHandler}>
-            <input
-                placeholder="Enter name"
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-            />
-            <button type="submit">Join</button>
-        </form>
+        <div className="join-page">
+            <div className="join-card">
+                <p className="join-card__eyebrow">Real-time chat</p>
+                <h1 className="join-card__title">Step into the conversation</h1>
+                <p className="join-card__copy">
+                    Pick a display name and join a fast, clean messaging workspace.
+                </p>
+                <form className="join-card__form" onSubmit={joinSubmitHandler}>
+                    <input
+                        className="join-card__input"
+                        placeholder="Enter your name"
+                        value={name}
+                        onChange={(e) => setName(e.target.value)}
+                    />
+                    <button className="join-card__button" type="submit">Join chat</button>
+                </form>
+            </div>
+        </div>
     );
 };
 

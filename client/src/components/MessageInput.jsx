@@ -13,14 +13,15 @@ const MessageInput = ({ onSendMessage }) => {
     }
 
     return (
-        <form onSubmit={handleSubmit}>
+        <form className="message-composer" onSubmit={handleSubmit}>
             <input
+                className="message-composer__input"
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Type message"
+                placeholder="Write a message"
             />
 
-            <button type="submit">Send</button>
+            <button className="message-composer__button" type="submit">Send</button>
         </form>
     )
 }
